@@ -1,0 +1,301 @@
+﻿====================================================================================================
+表 00_Units.json | 新增 0 删除 2
+  Id=1     BTR-82                                   OnDeathExplosionAmmoID None -> 978
+  Id=1     BTR-82                                   Cost                   55 -> 35
+  Id=2     M1A2 SEP v2 TUA                          OnDeathExplosionAmmoID None -> 978
+  Id=2     M1A2 SEP v2 TUA                          TimeModifierResurrect  -60.0 -> 235.45
+  Id=3     BMP-3                                    OnDeathExplosionAmmoID None -> 978
+  Id=4     2S19M1 Msta-S                            OnDeathExplosionAmmoID None -> 978
+  Id=4     2S19M1 Msta-S                            Cost                   140 -> 170
+  Id=5     Stryker MC                               OnDeathExplosionAmmoID None -> 978
+  Id=6     Humvee TOW-2                             OnDeathExplosionAmmoID None -> 978
+  Id=7     Mi-8MTV-5 Zeleniy                        CurrentStealth         0.8 -> 1.0
+  Id=7     Mi-8MTV-5 Zeleniy                        OnDeathExplosionAmmoID None -> 978
+  Id=7     Mi-8MTV-5 Zeleniy                        Stealth                0.8 -> 1.0
+  -Id=718   ESTSOF Officer
+  -Id=719   USMC Officer
+====================================================================================================
+表 01_Abilities.json | 新增 4 删除 2
+  Id=2     APS Trophy NoModel                       APSQuantity            4 -> 2
+  Id=3     Smoke x2 NoModel                         SmokeAmmunitionQuantity 2 -> 1
+  Id=9     Smoke x2 NoModel Default                 SmokeAmmunitionQuantity 2 -> 1
+  Id=13    APS Drozd2                               APSQuantity            2 -> 1
+  Id=14    APS Arena                                APSQuantity            4 -> 2
+  Id=15    APS Afghanit                             APSQuantity            2 -> 1
+  Id=17    Abilities T14 Armata                     APSQuantity            4 -> 2
+  Id=17    Abilities T14 Armata                     SmokeAmmunitionQuantity 2 -> 1
+  Id=21    ECM Heli 25 Default                      DecoyCooldown          0.6 -> 2.0
+  Id=22    ECM Heli 10 Default                      DecoyCooldown          0.6 -> 2.0
+  Id=23    ECM Heli 05 Default                      DecoyCooldown          0.6 -> 2.0
+  Id=24    ECM Heli 00 Default                      DecoyCooldown          0.6 -> 2.0
+  +Id=303   Smoke x2 NoModel ESV
+  +Id=304   ECM Shtora 50 NoModel
+  +Id=305   ECM Shtora 50
+  +Id=306   ECM Hardhat 50
+  -Id=6     ECM Shtora NoModel
+  -Id=7     ECM Shtora 
+====================================================================================================
+表 02_表2.json | 新增 1 删除 0
+  Id=31                                             AbilityId              6 -> 304
+  Id=33                                             AbilityId              7 -> 305
+  Id=81                                             AbilityId              6 -> 304
+  Id=88                                             AbilityId              7 -> 305
+  Id=390                                            AbilityId              80 -> 306
+  Id=395                                            AbilityId              80 -> 306
+  Id=667                                            AbilityId              80 -> 306
+  Id=671                                            AbilityId              1 -> 303
+  Id=673                                            AbilityId              1 -> 303
+  Id=675                                            AbilityId              80 -> 306
+  Id=777                                            AbilityId              1 -> 303
+  +Id=1857  
+====================================================================================================
+表 03_Ammunitions.json | 新增 14 删除 1
+  Id=1     Round 120 M256 AP M1A2C T3               HelicopterRange        None -> 0.0
+  Id=1     Round 120 M256 AP M1A2C T3               MaximalDamage          None -> 0.0
+  Id=1     Round 120 M256 AP M1A2C T3               PenetrationAOE         None -> 0.0
+  Id=1     Round 120 M256 AP M1A2C T3               GravityMultiplierOverride None -> -1.0
+  Id=1     Round 120 M256 AP M1A2C T3               IgnoreCoverField       None -> 0.0
+  Id=1     Round 120 M256 AP M1A2C T3               ApplyOverpenetration   None -> True
+  Id=2     Round 120 M256 HEAT M1A2C T3             HelicopterRange        None -> 0.0
+  Id=2     Round 120 M256 HEAT M1A2C T3             MaximalDamage          None -> 0.0
+  Id=2     Round 120 M256 HEAT M1A2C T3             PenetrationAOE         None -> 60.0
+  Id=2     Round 120 M256 HEAT M1A2C T3             MuzzleVelocity         550.0 -> 1050.0
+  Id=2     Round 120 M256 HEAT M1A2C T3             GravityMultiplierOverride None -> -1.0
+  Id=2     Round 120 M256 HEAT M1A2C T3             IgnoreCover            0.2 -> 0.5
+  +Id=957   Rocket 70 Hydra x7 Pod Heli
+  +Id=976   Round 30 2A42 T2 HE Heli Ka50
+  +Id=977   Round 30 2A42 T2 AP Heli Ka50
+  +Id=978   GroundVeh Explosion Reference
+  +Id=979   Aircraft Explosion Reference
+  +Id=984   Missile AT BGM-71F-6 TOW2B Aero GEN 2
+  +Id=989   Bomb 225kg GBU54 UAV
+  +Id=990   Round 30 M230 HEDP DAP Twin
+  +Id=991   Round 30 2A42 T3 AP BMPT
+  +Id=992   Round 57 2A91 Derivatsiya AP T3
+  +Id=993   Round 57 2A90 BRM AP T3
+  +Id=994   Round 57 2A90 BRM HE T3
+  +Id=995   Missile AA IglaS Radar Vehicles
+  +Id=996   Missile AA Stinger Radar Vehicles
+  -Id=956   Grenade 30x29 AGS17/30 Heli 
+====================================================================================================
+表 04_Armors.json | 新增 4 删除 2
+  Id=1     Armor BTR80 Base                         MaxHealthPoints        14 -> 10
+  Id=3     Armor BMP3 Base                          MaxHealthPoints        14 -> 12
+  Id=4     Armor MSTAS Base                         MaxHealthPoints        14 -> 12
+  Id=11    Armor HIMARS Base                        MaxHealthPoints        10 -> 6
+  Id=12    Armor KAMAZ Pantsir                      MaxHealthPoints        10 -> 6
+  Id=15    Armor Bradley Base                       MaxHealthPoints        14 -> 12
+  Id=18    Armor Infantry 2Men                      MaxHealthPoints        10 -> 8
+  Id=27    Naparnik Armor                           MaxHealthPoints        12 -> 10
+  Id=31    Armor LAV25A1                            MaxHealthPoints        14 -> 10
+  Id=32    Armor LAV25A2                            MaxHealthPoints        16 -> 12
+  Id=37    Armor LAVAT                              MaxHealthPoints        14 -> 10
+  Id=38    Armor LAVATM                             MaxHealthPoints        16 -> 12
+  +Id=522   Armor Flyer GMV Base
+  +Id=523   Armor Buk M2 M3 Base
+  +Id=524   Armor S300V4 Base
+  +Id=526   Armor Wolf WMIK Base
+  -Id=312   Armor Infantry Shock 14Men
+  -Id=314   Armor Infantry Shock 12Men
+====================================================================================================
+表 05_Mobilities.json | 新增 4 删除 0
+  Id=1     Tracks M1A2 Abrams 70kph                 MaxCrossCountrySpeed   55.0 -> 35.0
+  Id=1     Tracks M1A2 Abrams 70kph                 AfterBurnerECMEfficiencyModifier None -> 1.0
+  Id=1     Tracks M1A2 Abrams 70kph                 AfterBurnerDecoyEfficiencyModifier None -> 1.0
+  Id=1     Tracks M1A2 Abrams 70kph                 AfterBurnerLowAltLoiteringTime None -> 0.0
+  Id=3     Wheels BTR82A NonAmph                    MaxCrossCountrySpeed   50.0 -> 40.0
+  Id=3     Wheels BTR82A NonAmph                    AfterBurnerECMEfficiencyModifier None -> 1.0
+  Id=3     Wheels BTR82A NonAmph                    AfterBurnerDecoyEfficiencyModifier None -> 1.0
+  Id=3     Wheels BTR82A NonAmph                    AfterBurnerLowAltLoiteringTime None -> 0.0
+  Id=4     Tracks BMP3                              AfterBurnerECMEfficiencyModifier None -> 1.0
+  Id=4     Tracks BMP3                              AfterBurnerDecoyEfficiencyModifier None -> 1.0
+  Id=4     Tracks BMP3                              AfterBurnerLowAltLoiteringTime None -> 0.0
+  Id=5     Wheels Tigr Fast                         MaxCrossCountrySpeed   70.0 -> 50.0
+  +Id=408   Wheels KamAZ VDV Mostly Men
+  +Id=409   Wheels Unimog U5000 Mostly Men
+  +Id=410   Wheels MTV Armored Supply 2000
+  +Id=411   Wheels Tigr Fast 130
+====================================================================================================
+表 06_表6.json | 新增 0 删除 0
+  Id=1     AC130                                    AfterburnCornerSpeed   94.0 -> None
+  Id=1     AC130                                    AfterburnSpeed         125.0 -> 115.0
+  Id=1     AC130                                    CornerSpeedYaw         15.0 -> None
+  Id=1     AC130                                    CornerAfterburnSpeedYaw 15.0 -> None
+  Id=1     AC130                                    AfterBurnerLowAltSpeed None -> 0.0
+  Id=1     AC130                                    MaxSpeed               125.0 -> 115.0
+  Id=2     BigFast B1B                              AfterburnCornerSpeed   214.2 -> None
+  Id=2     BigFast B1B                              AfterburnSpeed         245.0 -> 224.0
+  Id=2     BigFast B1B                              CornerSpeedYaw         13.1142855 -> None
+  Id=2     BigFast B1B                              CornerAfterburnSpeedYaw 15.0 -> None
+  Id=2     BigFast B1B                              AfterBurnerLowAltSpeed None -> 192.0
+  Id=2     BigFast B1B                              MaxSpeed               175.0 -> 160.0
+====================================================================================================
+表 07_关系表-单位机动.json | 新增 3 删除 3
+  Id=387                                            MobilityId             5 -> 411
+  Id=758                                            MobilityId             212 -> 410
+  +Id=937   
+  +Id=1330  
+  +Id=1331  
+  -Id=1335  
+  -Id=1336  
+  -Id=1337  
+====================================================================================================
+表 08_Countries.json | 新增 0 删除 0
+====================================================================================================
+表 09_Turrets.json | 新增 1 删除 0
+  Id=165   PylonTurret GSh23L                       ModelFileName          'Weapon/UPK23_250' -> 'Weapon/UPK23_250_Heli'
+  +Id=1495  MainTurret HMMWV TOW M41 Aero
+====================================================================================================
+表 10_关系表-单位炮塔.json | 新增 1 删除 0
+  Id=1148                                           TurretId               616 -> 615
+  +Id=2329  
+====================================================================================================
+表 11_Weapons.json | 新增 2 删除 0
+  Id=1     Rifle M27 T3 Marines                     IgnoresStressCover     None -> False
+  Id=1     Rifle M27 T3 Marines                     MultitargetBurstTimersOverride None -> -1.0
+  Id=1     Rifle M27 T3 Marines                     MissileMergePowerOverride None -> -1.0
+  Id=2     Autocannon 30 2A72 T1                    TimeBetweenBurstsMin   2.2 -> 1.0
+  Id=2     Autocannon 30 2A72 T1                    ShotsPerBurstMin       4 -> 7
+  Id=2     Autocannon 30 2A72 T1                    TimeBetweenBurstsMax   5.18 -> 1.5
+  Id=2     Autocannon 30 2A72 T1                    IgnoresStressCover     None -> False
+  Id=2     Autocannon 30 2A72 T1                    NormalGroundAttackBurst 5 -> 8
+  Id=2     Autocannon 30 2A72 T1                    ShotsPerBurstMax       8 -> 11
+  Id=2     Autocannon 30 2A72 T1                    MultitargetBurstTimersOverride None -> -1.0
+  Id=2     Autocannon 30 2A72 T1                    TimeBetweenShotsInBurst 0.55 -> 0.2
+  Id=2     Autocannon 30 2A72 T1                    MissileMergePowerOverride None -> -1.0
+  +Id=1057  Autocannon 57 2A91 Derivatsiya
+  +Id=1070  ATGM M41 ITAS TOW2B Aero x1
+====================================================================================================
+表 12_关系表-炮塔武器.json | 新增 2 删除 0
+  Id=204                                            WeaponChannel          5 -> 0
+  Id=304                                            WeaponChannel          1 -> 0
+  Id=368                                            WeaponChannel          1 -> 0
+  Id=568                                            WeaponId               302 -> 1057
+  Id=782                                            WeaponChannel          0 -> 12
+  Id=786                                            WeaponChannel          0 -> 7
+  Id=1039                                           WeaponChannel          12 -> 0
+  Id=1041                                           WeaponChannel          12 -> 0
+  Id=1043                                           WeaponChannel          0 -> 12
+  Id=1085                                           WeaponChannel          1 -> 12
+  Id=1432                                           WeaponChannel          12 -> 0
+  Id=1434                                           WeaponChannel          12 -> 0
+  +Id=2010  
+  +Id=2011  
+====================================================================================================
+表 13_关系表-单位武器弹药.json | 新增 2 删除 3
+  Id=67                                             Quantity               26 -> 210
+  Id=79                                             Quantity               35 -> 180
+  Id=80                                             Quantity               70 -> 450
+  Id=116                                            Quantity               50 -> 75
+  Id=189                                            AmmunitionId           18 -> 996
+  Id=337                                            Quantity               52 -> 210
+  Id=363                                            Quantity               150 -> 375
+  Id=370                                            Quantity               150 -> 375
+  Id=417                                            Quantity               31 -> 83
+  Id=420                                            Quantity               25 -> 125
+  Id=434                                            AmmunitionId           17 -> 957
+  Id=701                                            Quantity               125 -> 500
+  +Id=4301  
+  +Id=4420  
+  -Id=1863  
+  -Id=4271  
+  -Id=4272  
+====================================================================================================
+表 14_关系表-单位传感器.json | 新增 0 删除 2
+  Id=965                                            SensorId               3 -> 1
+  -Id=1433  
+  -Id=1434  
+====================================================================================================
+表 15_Sensors.json | 新增 0 删除 0
+  Id=1     Good Optics                              OpticsHelicopters      None -> 875.0
+  Id=2     Medium Optics                            OpticsHelicopters      None -> 600.0
+  Id=3     Very Good Optics                         OpticsHelicopters      None -> 1000.0
+  Id=4     Bad Optics                               OpticsHelicopters      None -> 500.0
+  Id=5     Exceptional Optics                       OpticsHelicopters      None -> 1200.0
+  Id=6     Optics Plane Air Superiority             OpticsHighAltitude     6000.0 -> 7000.0
+  Id=6     Optics Plane Air Superiority             OpticsLowAltitude      2000.0 -> 2500.0
+  Id=6     Optics Plane Air Superiority             OpticsHelicopters      None -> 1200.0
+  Id=7     Optics SHORAD +Bad                       OpticsHelicopters      None -> 1000.0
+  Id=8     Optics SAM HA + Bad                      OpticsHelicopters      None -> 1000.0
+  Id=9     Optics Plane Ground Attack               OpticsHighAltitude     3000.0 -> 3500.0
+  Id=9     Optics Plane Ground Attack               OpticsLowAltitude      2000.0 -> 2500.0
+====================================================================================================
+表 16_表16.json | 新增 0 删除 2
+  Id=877                                            PrimaryWeaponId        122 -> 29
+  Id=877                                            SpecialWeaponId        137 -> 31
+  Id=878                                            PrimaryWeaponId        122 -> 29
+  Id=878                                            SpecialWeaponId        137 -> 31
+  Id=879                                            PrimaryWeaponId        122 -> 29
+  Id=880                                            PrimaryWeaponId        151 -> 167
+  Id=881                                            PrimaryWeaponId        151 -> 167
+  Id=882                                            PrimaryWeaponId        122 -> 29
+  -Id=1663  
+  -Id=1664  
+====================================================================================================
+表 17_表17.json | 新增 0 删除 2
+  Id=554                                            WeaponId               122 -> 29
+  Id=555                                            WeaponId               137 -> 31
+  Id=635                                            WeaponId               151 -> 167
+  -Id=1428  
+  -Id=1429  
+====================================================================================================
+表 18_Modifications.json | 新增 2 删除 0
+  Id=53    Armor LMTV                               UIName                 'Custom_Slot_Armor' -> 'Custom_Slot_Unit_variant'
+  Id=53    Armor LMTV                               Type                   5 -> 7
+  Id=500   Armor MTV                                UIName                 'Custom_Slot_Armor' -> 'Custom_Slot_Unit_variant'
+  Id=500   Armor MTV                                Type                   5 -> 7
+  +Id=819   Cargo KamAZ VDV
+  +Id=820   Cargo Unimog
+====================================================================================================
+表 19_ModificationOptions.json | 新增 5 删除 0
+  Id=7     Armor Stryker Base                       InfantrySlots          None -> 0
+  Id=8     Armor Stryker SRAT                       Cost                   15 -> 20
+  Id=8     Armor Stryker SRAT                       InfantrySlots          None -> 0
+  Id=9     Option MainTurret Stryker M2             InfantrySlots          None -> 0
+  Id=10    Option MainTurret Stryker Mk19           InfantrySlots          None -> 0
+  Id=11    Option MainTurret Stryker M2 Javelin     InfantrySlots          None -> 0
+  Id=12    Option MainTurret Stryker Mk19 Javelin   InfantrySlots          None -> 0
+  Id=15    Option MainTurret Stryker Dragoon        Cost                   20 -> 15
+  Id=15    Option MainTurret Stryker Dragoon        InfantrySlots          None -> 0
+  Id=16    Variant M6Linebacker Old                 InfantrySlots          None -> 0
+  Id=17    Variant M6Linebacker New                 InfantrySlots          None -> 0
+  Id=18    Option Armor LAV25A1                     InfantrySlots          None -> 0
+  +Id=3370  Cargo KamAZ VDV Mostly Supplies
+  +Id=3371  Cargo KamAZ VDV Mostly Men
+  +Id=3372  Cargo Unimog Mostly Supplies
+  +Id=3373  Cargo Unimog Mostly Men
+  +Id=3444  Option MainTurret HMMWV TOW M41 Aero
+====================================================================================================
+表 20_关系表-单位装甲.json | 新增 0 删除 2
+  Id=251                                            ArmorId                39 -> 524
+  Id=361                                            ArmorId                39 -> 523
+  Id=685                                            ArmorId                39 -> 523
+  Id=745                                            ArmorId                278 -> 83
+  Id=862                                            ArmorId                289 -> 275
+  Id=863                                            ArmorId                280 -> 281
+  Id=865                                            ArmorId                289 -> 275
+  Id=866                                            ArmorId                314 -> 283
+  Id=867                                            ArmorId                312 -> 118
+  Id=868                                            ArmorId                289 -> 275
+  Id=869                                            ArmorId                276 -> 282
+  Id=901                                            ArmorId                276 -> 282
+  -Id=1449  
+  -Id=1450  
+====================================================================================================
+表 21_关系表-单位专精.json | 新增 0 删除 0
+  Id=103                                            MaxAvailabilityXp0     4 -> 2
+  Id=104                                            MaxAvailabilityXp0     4 -> 3
+  Id=105                                            MaxAvailabilityXp0     4 -> 2
+  Id=164                                            MaxAvailabilityXp0     6 -> 4
+  Id=165                                            MaxAvailabilityXp0     4 -> 2
+  Id=166                                            MaxAvailabilityXp0     4 -> 3
+  Id=173                                            MaxAvailabilityXp0     4 -> 2
+  Id=177                                            MaxAvailabilityXp0     8 -> 6
+  Id=221                                            MaxAvailabilityXp0     4 -> 2
+  Id=223                                            MaxAvailabilityXp0     8 -> 6
+  Id=247                                            MaxAvailabilityXp0     4 -> 3
+  Id=362                                            MaxAvailabilityXp0     4 -> 6
+====================================================================================================
+表 22_Specializations.json | 新增 0 删除 0
+====================================================================================================
+表 23_关系表-专精可用性.json | 新增 0 删除 0
